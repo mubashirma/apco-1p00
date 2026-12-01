@@ -1,0 +1,61 @@
+body {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #222222;
+}
+
+header, footer {
+  background-color: #eef3f8;
+  padding: 16px;
+}
+
+/* Lab task: change this heading colour to darkgreen or maroon. */
+h1, h2, h3 {
+  color: #174b7a;
+}
+
+a {
+  color: #174b7a;
+}
+
+nav {
+  margin: 16px 0;
+}
+
+nav a {
+  display: inline-block;
+  margin-right: 14px;
+}
+
+section, article {
+  margin-bottom: 20px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  text-align: left;
+  margin-bottom: 6px;
+}
+
+th, td {
+  border: 1px solid #a8b4c0;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #eef3f8;
+}
